@@ -1,0 +1,2 @@
+Welcome to the earthchan-bot wiki!
+This wiki page will have all the things you need to setup your own bot, and how to use the earthchan bot! If you want to add earthchan to your very own server, then follow this link: https://discordapp.com/api/oauth2/authorize?client_id=702219669855010876&permissions=8&scope=bot
